@@ -1,0 +1,27 @@
+🚀 快速开始指南
+==================
+
+步骤 1: 安装必要工具
+--------------------
+1. 安装 Rust: https://rustup.rs/
+2. 安装 wasm-pack:
+   cargo install wasm-pack
+
+步骤 2: 构建项目
+--------------------
+Windows 用户:
+   双击运行 build.bat
+
+Linux/macOS 用户:
+   chmod +x build.sh
+   ./build.sh
+
+步骤 3: 使用浏览器
+--------------------
+在浏览器中打开: http://localhost:8080
+
+🎉 开始测试性能对比吧！
+
+---
+详细文档请查看 README.md
+
